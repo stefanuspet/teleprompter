@@ -169,7 +169,7 @@ app/build/outputs/apk/debug/app-debug.apk
 
 Dibuat oleh **Stefanuspet** — platform jasa coding profesional yang fokus membantu mahasiswa IT Indonesia menyelesaikan tugas dan project pemrograman dengan cepat, berkualitas, dan terjangkau.
 
-- 🌐 Website: [stefanuspet.vercel.app](#)
+- 🌐 Website: [stefanuspet.vercel.app](https://stefanuspet.vercel.app)
 - 📧 Email: stefanuspetra.p@gmail.com
 
 ---
