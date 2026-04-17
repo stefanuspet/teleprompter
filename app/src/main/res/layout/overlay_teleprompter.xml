@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/overlayContainer"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- Baris 1: Playback Controls -->
+    <LinearLayout
+        android:id="@+id/controlBar"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:background="#E6000000">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="LIVE"
+                android:textColor="#00E5FF"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.15" />
+
+            <TextView
+                android:id="@+id/tvEstimate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="~0m 0s"
+                android:textColor="#3A4A6A"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+        <!-- Play/Pause -->
+        <ImageButton
+            android:id="@+id/btnPlayPause"
+            android:layout_width="40dp"
+            android:layout_height="36dp"
+            android:src="@drawable/ic_pause"
+            android:background="@drawable/bg_btn_cyan_overlay"
+            android:padding="8dp"
+            android:layout_marginEnd="6dp"
+            android:scaleType="fitCenter" />
+
+        <!-- Reset -->
+        <ImageButton
+            android:id="@+id/btnReset"
+            android:layout_width="40dp"
+            android:layout_height="36dp"
+            android:src="@drawable/ic_reset"
+            android:background="@drawable/bg_btn_dark_overlay"
+            android:padding="8dp"
+            android:layout_marginEnd="6dp"
+            android:scaleType="fitCenter" />
+
+        <!-- Stop -->
+        <ImageButton
+            android:id="@+id/btnStop"
+            android:layout_width="40dp"
+            android:layout_height="36dp"
+            android:src="@drawable/ic_stop"
+            android:background="@drawable/bg_btn_red_overlay"
+            android:padding="8dp"
+            android:scaleType="fitCenter" />
+
+    </LinearLayout>
+
+    <!-- Baris 2: Adjustment Controls -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="38dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:background="#CC000000">
+
+        <ImageView
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:src="@drawable/ic_speed"
+            android:layout_marginEnd="4dp" />
+
+        <Button
+            android:id="@+id/btnSpeedDown"
+            android:layout_width="30dp"
+            android:layout_height="26dp"
+            android:text="−"
+            android:textSize="15sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1A2A3A"
+            android:stateListAnimator="@null"
+            android:padding="0dp"
+            android:layout_marginEnd="3dp" />
+
+        <Button
+            android:id="@+id/btnSpeedUp"
+            android:layout_width="30dp"
+            android:layout_height="26dp"
+            android:text="+"
+            android:textSize="15sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1A2A3A"
+            android:stateListAnimator="@null"
+            android:padding="0dp"
+            android:layout_marginEnd="10dp" />
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="18dp"
+            android:background="#1E2D4A"
+            android:layout_marginEnd="10dp" />
+
+        <ImageView
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:src="@drawable/ic_font"
+            android:layout_marginEnd="4dp" />
+
+        <Button
+            android:id="@+id/btnFontDown"
+            android:layout_width="30dp"
+            android:layout_height="26dp"
+            android:text="−"
+            android:textSize="15sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1A2A3A"
+            android:stateListAnimator="@null"
+            android:padding="0dp"
+            android:layout_marginEnd="3dp" />
+
+        <Button
+            android:id="@+id/btnFontUp"
+            android:layout_width="30dp"
+            android:layout_height="26dp"
+            android:text="+"
+            android:textSize="15sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1A2A3A"
+            android:stateListAnimator="@null"
+            android:padding="0dp"
+            android:layout_marginEnd="10dp" />
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="18dp"
+            android:background="#1E2D4A"
+            android:layout_marginEnd="10dp" />
+
+        <ImageButton
+            android:id="@+id/btnMirror"
+            android:layout_width="30dp"
+            android:layout_height="26dp"
+            android:src="@drawable/ic_mirror"
+            android:background="@drawable/bg_btn_dark_overlay"
+            android:padding="6dp"
+            android:scaleType="fitCenter" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1" />
+
+    </LinearLayout>
+
+    <!-- Teks Area -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ScrollView
+            android:id="@+id/scrollView"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scrollbars="none"
+            android:overScrollMode="never">
+
+            <TextView
+                android:id="@+id/tvTeleprompter"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:paddingTop="12dp"
+                android:paddingBottom="60dp"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:lineSpacingMultiplier="1.5"
+                android:textStyle="bold" />
+
+        </ScrollView>
+
+        <TextView
+            android:id="@+id/tvCountdown"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="3"
+            android:textColor="#FFFFFF"
+            android:textSize="72sp"
+            android:textStyle="bold"
+            android:background="#CC000000"
+            android:visibility="gone" />
+
+    </FrameLayout>
+
+    <!-- Drag Handle -->
+    <View
+        android:id="@+id/dragHandle"
+        android:layout_width="match_parent"
+        android:layout_height="18dp"
+        android:background="#CC000000"
+        android:foreground="@drawable/bg_drag_handle" />
+
+</LinearLayout>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Monitor/Screen shape -->
+    <path
+        android:fillColor="#0D1F3C"
+        android:pathData="M18,26 Q18,20 24,20 L84,20 Q90,20 90,26 L90,68 Q90,74 84,74 L62,74 L65,84 L43,84 L46,74 L24,74 Q18,74 18,68 Z" />
+
+    <!-- Screen inner glow border -->
+    <path
+        android:fillColor="#00E5FF"
+        android:fillAlpha="0.15"
+        android:pathData="M22,28 Q22,24 26,24 L82,24 Q86,24 86,28 L86,66 Q86,70 82,70 L26,70 Q22,70 22,66 Z" />
+
+    <!-- Text lines (script/teleprompter) -->
+    <path
+        android:fillColor="#00E5FF"
+        android:fillAlpha="0.9"
+        android:pathData="M30,34 L78,34 Q79,34 79,35.5 L79,37 Q79,38 78,38 L30,38 Q29,38 29,37 L29,35.5 Q29,34 30,34 Z" />
+
+    <path
+        android:fillColor="#00E5FF"
+        android:fillAlpha="0.6"
+        android:pathData="M30,43 L70,43 Q71,43 71,44.5 L71,46 Q71,47 70,47 L30,47 Q29,47 29,46 L29,44.5 Q29,43 30,43 Z" />
+
+    <path
+        android:fillColor="#00E5FF"
+        android:fillAlpha="0.4"
+        android:pathData="M30,52 L62,52 Q63,52 63,53.5 L63,55 Q63,56 62,56 L30,56 Q29,56 29,55 L29,53.5 Q29,52 30,52 Z" />
+
+    <!-- Play button circle background -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M73,47 m-12,0 a12,12 0,1 1,24 0 a12,12 0,1 1,-24 0" />
+
+    <!-- Play triangle -->
+    <path
+        android:fillColor="#080E1C"
+        android:pathData="M70,42 L70,52 L79,47 Z" />
+
+    <!-- Monitor stand -->
+    <path
+        android:fillColor="#0D1F3C"
+        android:pathData="M47,74 L48,82 L60,82 L61,74 Z" />
+
+    <!-- Monitor base -->
+    <path
+        android:fillColor="#00E5FF"
+        android:fillAlpha="0.5"
+        android:pathData="M38,82 Q38,84 40,84 L68,84 Q70,84 70,82 L70,82 Q70,80 68,80 L40,80 Q38,80 38,82 Z" />
+
+</vector>

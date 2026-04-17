@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Teleprompter" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#00E5FF</item>
+        <item name="colorPrimaryVariant">#0A1628</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="colorSurface">#0A1628</item>
+        <item name="colorOnSurface">#FFFFFF</item>
+        <item name="android:windowBackground">#080E1C</item>
+        <item name="android:statusBarColor">#080E1C</item>
+        <item name="android:navigationBarColor">#0A1628</item>
+    </style>
+
+    <!-- Splash Screen Theme -->
+    <style name="Theme.Teleprompter.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#080E1C</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="windowSplashScreenAnimationDuration">800</item>
+        <item name="postSplashScreenTheme">@style/Theme.Teleprompter</item>
+    </style>
+</resources>
